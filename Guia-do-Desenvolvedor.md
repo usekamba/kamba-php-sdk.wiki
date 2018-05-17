@@ -1,4 +1,3 @@
-# Guia do Desenvolvedor
 
 [[Home | kamba-sdk-php-developer-guide]] | [[Guia de Instalação | instalation-guide]] | [[Ambiente Sandbox | sandbox]] | [[Chaves de API|API-token]] | [[Métodos de Pagamento | payment-method]]
 
