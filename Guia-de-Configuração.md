@@ -41,4 +41,6 @@ print_r($transactionResponse);
 ```
 >**Response:** Caso precise mais detalhes sobre a implementação da `API Kamba Checkout` acesse a [documentação](https://docs.usekamba.com/) 
 
+# Reportando um Bug
 
+Se você descobrir qualquer questão relacionada a segurança, por favor, envie um e-mail para **info@usekamba.com**
