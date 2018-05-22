@@ -3,7 +3,7 @@
 * **Configuração de variáveis de ambiente**
 
 ```php
-require __DIR__.'/../vendor/autoload.php';
+require __DIR__.'/vendor/autoload.php';
 
 // Insira aqui o seu KAMBA_API_KEY sem a palavra "Token" como no exemplo abaixo
 putenv('KAMBA_API_KEY=7p2RbUyWWCq34cLd8QJJFQtt');
